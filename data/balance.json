@@ -1,0 +1,50 @@
+{
+  "width": 576,
+  "height": 704,
+  "stepHz": 120,
+  "radius": 6,
+  "paddleWidth": 96,
+  "paddleHeight": 16,
+  "paddleY": 640,
+  "paddleSpeed": 1100,
+  "gridX": 24,
+  "gridY": 96,
+  "colPitch": 48,
+  "rowPitch": 26,
+  "brickWidth": 46,
+  "brickHeight": 22,
+  "initialSpeed": [
+    360,
+    380,
+    395,
+    415,
+    430,
+    445
+  ],
+  "speedStep": 8,
+  "speedMax": 590,
+  "angle": 62,
+  "steer": 6,
+  "maxAngle": 68,
+  "chainThresholds": [
+    4,
+    8,
+    12
+  ],
+  "bag": "WWWSSMMLLPPJ",
+  "dropSpeed": 155,
+  "timers": {
+    "W": 12,
+    "S": 8,
+    "L": 8,
+    "P": 6
+  },
+  "prizes": [
+    1000,
+    3000,
+    8000
+  ],
+  "shakePx": 3,
+  "particleCap": 160,
+  "version": 1
+}

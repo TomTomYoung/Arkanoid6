@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c101a"><title>ARKANOID 6 | アルカノイド</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./main.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="brand" aria-label="Arkanoid 6"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>ARKANOID<span class="six">6</span></div>
+<div class="tools"><button id="sound" aria-label="音声を切り替える" aria-pressed="true">♪ 音声</button><button id="settings" aria-label="設定を開く">⚙ 設定</button></div></header>
+<main class="cabinet">
+<aside class="left-side"><section class="module stages"><h2>ステージ <small>全6面</small></h2><ol id="stages"></ol></section>
+<section class="module controls"><h2>操作</h2><p><kbd>←</kbd> <kbd>→</kbd><span>移動</span></p><p><kbd>SPACE</kbd><span>発射</span></p><p><kbd>ESC</kbd><span>一時停止</span></p><small>マウスは左右移動とクリック</small></section></aside>
+<section class="console" aria-label="ゲーム盤面">
+<div class="rail"><div><i></i><strong id="round">ROUND 01</strong><span id="stage-name">風穴</span></div><button id="pause" aria-label="一時停止">Ⅱ</button></div>
+<div class="mobile-hud"><span>得点 <b id="small-score">0</b></span><span>残機 <b id="small-lives">3</b></span><span>連鎖 <b id="small-chain">0</b></span></div>
+<div class="court" id="court"><canvas id="game" width="576" height="704" aria-label="アルカノイドのゲーム盤。矢印で移動し、スペースで発射します"></canvas>
+<div id="overlay" class="overlay"><div class="overlay-card" id="card"></div></div>
+<div id="gold" class="gold" hidden></div><div id="hint" class="serve-hint" hidden></div></div>
+<div class="touch-controls"><div id="drag" aria-label="指を左右にドラッグして移動">◀　スライドで移動　▶</div><button id="fire">発射</button></div>
+<div class="strip"><span id="effects">装備なし</span><span id="remaining">残り 37</span></div></section>
+<aside class="right-side"><section class="module scorebox"><h2>スコア</h2><output id="score">000000</output><div class="rule"></div><div class="stat"><span>自己ベスト</span><b id="best">0</b></div><div class="stat"><span>連鎖</span><b id="chain">0</b></div><div class="stat"><span>残機</span><div id="lives" aria-label="残機3"></div></div></section>
+<section class="module capsules"><h2>カプセル</h2><ul id="capsules"></ul></section>
+</aside></main>
+<dialog id="options"><form method="dialog"><div class="dialog-head"><h2>設定</h2><button value="close" aria-label="設定を閉じる">×</button></div>
+<label>音量 <input id="volume" type="range" min="0" max="100" step="1"></label>
+<label>消音 <input id="muted" type="checkbox"></label><label>振動・画面揺れ <input id="shake" type="checkbox"></label>
+<label>演出量 <select id="detail"><option value="full">標準</option><option value="low">少</option></select></label>
+<details><summary>遊び方</summary><p>パドル中央で球を真上に、端で斜めに返します。戻ってくるまでに4・8・12個壊すと得点倍率が上がります。</p><p>金を拾ったら中央で1,000点を確定。端で返し4個壊すと3,000点、さらに端で返し6個壊すと8,000点です。</p><p>レーザーは発射を長押し。タッチ操作は盤面下をドラッグし、別の指で発射できます。</p></details>
+<button class="primary" value="close">閉じる</button></form></dialog>
+<div class="sr" id="live" aria-live="polite"></div><noscript>プレイにはJavaScriptを有効にしてください。</noscript>
+</body></html>

@@ -1,0 +1,19 @@
+name: Game checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test
+      - name: Verify desktop and touch controls in Chrome
+        run: |
+          python3 -m venv "$RUNNER_TEMP/arkanoid-test"
+          "$RUNNER_TEMP/arkanoid-test/bin/pip" install playwright==1.55.0
+          "$RUNNER_TEMP/arkanoid-test/bin/python" test/browser_smoke.py

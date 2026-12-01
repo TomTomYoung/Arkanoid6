@@ -1,0 +1,62 @@
+[
+  {
+    "name": "風穴",
+    "rows": [
+      "oo.ooXoo.oo",
+      "oo.ooooo.oo",
+      "oo.ooooo.oo",
+      "oowooooo.oo"
+    ]
+  },
+  {
+    "name": "導火線",
+    "rows": [
+      "ooooo.ooooo",
+      ".oo.....oo.",
+      "ocXXXXXXXco",
+      ".oo.....oo."
+    ]
+  },
+  {
+    "name": "金庫番",
+    "rows": [
+      "oooooo...oo",
+      "oooooo...oo",
+      "oo..oo...oj",
+      "oo..oo...oo",
+      ".c..o....o."
+    ]
+  },
+  {
+    "name": "鋼の階段",
+    "rows": [
+      "...ooocooo.",
+      "..oo#ooooo.",
+      ".oo##aaac..",
+      "oo##aaao...",
+      "X##aaao....",
+      "c..oo......"
+    ]
+  },
+  {
+    "name": "二つの貯蔵庫",
+    "rows": [
+      "ooooo#ooooo",
+      "ooXoo#ococo",
+      "ooXoo#ooooo",
+      "ocXoo#ococo",
+      "aa.aa#aa.aa",
+      ".....#....."
+    ]
+  },
+  {
+    "name": "双塔炉",
+    "rows": [
+      "....oBo....",
+      ".T..aaa..T.",
+      ".ac.....ca.",
+      ".ooX...Xoo.",
+      "...oo.oo..."
+    ]
+  }
+]
