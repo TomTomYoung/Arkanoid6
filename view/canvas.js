@@ -51,7 +51,7 @@ export class Board {
     }
     c.fillStyle='#506479';c.font='11px monospace';c.textAlign='left';
     c.fillText('R / 0'+(s.stage+1),24,35);
-    c.textAlign='right';c.fillText('ARK · 06',w-24,35);
+    c.textAlign='right';c.fillText('CHAIN KILN',w-24,35);
     c.restore();
     this.bricks(s);
     for(const sh of s.shots){const y=lerp(sh.py,sh.y,alpha);c.fillStyle='#ffab84';c.fillRect(sh.x-2,y,4,13);c.fillStyle='#fff0c9';c.fillRect(sh.x-1,y,2,8);}
