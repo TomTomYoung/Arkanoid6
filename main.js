@@ -82,8 +82,12 @@ async function startApp(){
     $('card').replaceChildren();
     switch(state.phase){
       case 'title':{
-        const h=line('h1','ARKANOID');const em=document.createElement('em');em.textContent='6';h.append(em);
-        line('p','球を打ち返し、全6面の壁を崩してください。');action('▶　ゲーム開始',()=>restart(newSeed()));
+        const title=line('h1','連鎖炉');
+        const logo=document.createElement('img');
+        logo.src='./kiln.svg';logo.alt='';logo.width=48;logo.height=48;
+        title.prepend(logo);
+        line('div','CHAIN KILN').className='subtitle';
+        line('p','全6面のブロック崩し。連鎖で道を切り開き、双塔炉の炉心を砕こう。');action('▶　ゲーム開始',()=>restart(newSeed()));
         if(history.last)action('前回と同じ配置',()=>restart(history.last.seed),false);
         break;
       }
